@@ -2,6 +2,8 @@
 
 Portable, vendor-agnostic orchestration specification (`AGENTS.md`, `HARNESS.md`, `SKILLS.md`, `ROE.md`, `MEMORY.md`, `TOOLS.md`) integrating a **Planner–Worker** POMDP decision engine, multi-constraint **RCSP A\*** routing, **Bayesian Anti-Decoy** filtering, exponential-decay **OPSEC budgeting**, and a dual **MITRE ATT&CK + MITRE ATLAS** graph—engineered to work across any LLM provider (OpenAI, Google Gemini, Anthropic Claude, local open-weights models) and any environment (Web Chats, VS Code, OpenCode, Antigravity IDE, CLI agents).
 
+> **Use responsibly and at your own risk.** You are responsible for how you use, modify, or deploy this pack, online or offline. Use it only with proper authorization. The authors and contributors are not responsible for your use or its consequences. Read [DISCLAIMER.md](DISCLAIMER.md).
+
 ## Architecture Overview
 
 ```text
@@ -31,6 +33,7 @@ Portable, vendor-agnostic orchestration specification (`AGENTS.md`, `HARNESS.md`
 | `SKILLS.md` | Modular skill registry, routing table, and composability rules across ATT&CK and ATLAS domains. |
 | `skills/*.md` | Standalone domain playbooks (`code-architect.md`, `debugger-rca.md`, `security-auditor.md`, `math-verifier.md`, `dual-graph-planner.md`). |
 | `ROE.md` | Deterministic Rules of Engagement (RoE), CIDR/domain scope gates, HITL checkpoints, and hardened anti-injection controls. |
+| `DISCLAIMER.md` | Plain-language and formal notices about responsible use, warranties, and liability. |
 | `MEMORY.md` | Persistent belief-state summary, architectural invariants, ADR log, and task checkpoints. |
 | `TOOLS.md` | Model-agnostic tool abstraction layer, PTY session lifecycle, MITM telemetry custody, and filesystem hygiene. |
 | `.vscode/settings.json` | VS Code configuration enabling Markdown instruction files automatically without telemetry clutter. |
