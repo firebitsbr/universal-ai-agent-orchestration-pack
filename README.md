@@ -2,7 +2,13 @@
 
 Portable, vendor-agnostic orchestration specification (`AGENTS.md`, `HARNESS.md`, `SKILLS.md`, `ROE.md`, `MEMORY.md`, `TOOLS.md`) integrating a **Planner–Worker** POMDP decision engine, multi-constraint **RCSP A\*** routing, **Bayesian Anti-Decoy** filtering, exponential-decay **OPSEC budgeting**, and a dual **MITRE ATT&CK + MITRE ATLAS** graph—engineered to work across any LLM provider (OpenAI, Google Gemini, Anthropic Claude, local open-weights models) and any environment (Web Chats, VS Code, OpenCode, Antigravity IDE, CLI agents).
 
-> **Use responsibly and at your own risk.** You are responsible for how you use, modify, or deploy this pack, online or offline. Use it only with proper authorization. The authors and contributors are not responsible for your use or its consequences. Read [DISCLAIMER.md](DISCLAIMER.md).
+## Responsible Use and Disclaimer
+
+**Plain-language notice:** Use this pack at your own risk. You are responsible for how you use, modify, or deploy it, online, offline, locally, or in the real world. Get proper authorization and follow applicable laws and agreements. The author and contributors do not control your use and are not responsible for your actions or their consequences.
+
+**Formal notice:** To the maximum extent permitted by applicable law, this pack is provided **“AS IS” and “AS AVAILABLE,”** without warranties. The author, contributors, maintainers, and distributors disclaim liability for claims, losses, or damages arising from its access, use, modification, redistribution, or deployment, whether online, offline, local, or in a real-world setting. You are solely responsible for obtaining authorization and complying with applicable laws, regulations, contracts, licenses, privacy requirements, and third-party terms. Nothing here excludes liability or rights that cannot legally be excluded. This notice is not legal advice.
+
+See [DISCLAIMER.md](DISCLAIMER.md) for the full responsible-use and liability notice.
 
 ## Architecture Overview
 
