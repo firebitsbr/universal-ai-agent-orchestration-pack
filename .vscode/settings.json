@@ -1,0 +1,16 @@
+{
+  "files.associations": {
+    "AGENTS.md": "markdown",
+    "HARNESS.md": "markdown",
+    "SKILLS.md": "markdown",
+    "ROE.md": "markdown",
+    "MEMORY.md": "markdown",
+    "TOOLS.md": "markdown"
+  },
+  "markdown.preview.breaks": true,
+  "editor.wordWrap": "on",
+  "chat.instructionsFilesLocations": {
+    ".": true,
+    "skills": true
+  }
+}
